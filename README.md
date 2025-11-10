@@ -1,0 +1,1 @@
+# generador-recursos-friki
